@@ -1,0 +1,3 @@
+The degree of freedom is an independent physical parameter which defines the state of a system. The set of all these states is the phase space. Trajectories in phase space do no intersect due to the existence and uniqueness [theorem](https://en.wikipedia.org/wiki/Picard%E2%80%93Lindel%C3%B6f_theorem). See Nonlinear Dynamics and Chaos by Stogatz for a great resource on this stuff.  
+
+One of the justifications given for the point of quantum computers is often given as the number of controllable degrees of freedom.
