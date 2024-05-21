@@ -3,3 +3,5 @@ One of the most useful assumptions to make about the world is that a particle. T
 The velocity is: ${\bf \dot{r}} = \frac{\bf dr}{dt}$, 
 
 and the acceleration is  ${\bf \ddot{r}} = \frac{\bf d^2r}{dt^2}$
+
+The degrees of freedom scales with the number of particles. 
